@@ -1,0 +1,7 @@
+Artificial Intelligence is a field of computer science that focuses on creating machines capable of performing tasks that normally require human intelligence.
+
+AI systems can perform tasks such as reasoning, learning, problem solving, understanding language and decision making.
+
+Artificial intelligence includes areas such as machine learning, deep learning, robotics and natural language processing.
+
+AI is widely used in applications like virtual assistants, autonomous vehicles and medical diagnosis systems.

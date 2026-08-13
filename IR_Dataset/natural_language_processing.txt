@@ -1,0 +1,7 @@
+Natural Language Processing is a branch of artificial intelligence that enables computers to understand, interpret and generate human language.
+
+NLP combines computer science, linguistics and machine learning techniques.
+
+Applications of NLP include chatbots, translation systems, sentiment analysis and speech recognition.
+
+Modern NLP systems use deep learning models such as transformers to process large amounts of text data.

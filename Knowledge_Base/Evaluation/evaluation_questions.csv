@@ -1,0 +1,37 @@
+Question,Category,Expected_Keyword
+
+What is machine learning?,IR,learning
+Explain artificial intelligence,IR,intelligence
+What is NLP?,IR,language
+What is deep learning?,IR,neural
+What is computer vision?,IR,visual
+Explain robotics,IR,robots
+What is generative AI?,IR,content
+What are applications of AI?,IR,applications
+What is supervised learning?,IR,data
+What is reinforcement learning?,IR,reward
+
+Tell me about Biryani,Food,biryani
+Tell me about Pizza,Food,pizza
+Suggest vegetarian food,Food,vegetarian
+Suggest spicy food,Food,spicy
+Suggest healthy food,Food,healthy
+Suggest Indian food,Food,indian
+Suggest low calorie food,Food,low
+Tell me about Pasta,Food,pasta
+Suggest protein rich food,Food,protein
+Suggest breakfast food,Food,breakfast
+Tell me about Sushi,Food,sushi
+Suggest cheap food,Food,low
+Suggest dinner food,Food,dinner
+Tell me about Salad,Food,salad
+Suggest Italian food,Food,italian
+
+hello,Dialogue,hello
+hi,Dialogue,hello
+how are you,Dialogue,great
+what is your name,Dialogue,chatbot
+thank you,Dialogue,welcome
+bye,Dialogue,goodbye
+hows the weather today,Dialoge,it looks pretty good but use your sunscreen mandatorily
+see you,Dialogue,would love to see you again

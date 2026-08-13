@@ -1,0 +1,9 @@
+Deep Learning is a subset of machine learning that uses artificial neural networks to learn complex patterns from large amounts of data.
+
+Deep learning models contain multiple layers of interconnected nodes called neurons. These layers allow the system to extract high-level features from raw data.
+
+Convolutional Neural Networks are commonly used for image processing and computer vision tasks.
+
+Recurrent Neural Networks are used for sequential data such as speech and text.
+
+Deep learning applications include image recognition, speech recognition, autonomous vehicles and medical diagnosis.

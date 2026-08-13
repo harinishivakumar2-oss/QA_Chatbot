@@ -1,0 +1,39 @@
+Food_Name,Cuisine,Category,Main_Ingredient,Taste,Spice_Level,Calories,Protein,Health_Benefit,Best_For,Price_Range,Vegetarian
+
+Biryani,Indian,Main Course,Rice and Spices,Spicy,High,450,15,Energy,Lunch,Medium,No
+
+Masala Dosa,Indian,Breakfast,Rice and Lentils,Crispy,Medium,300,8,Healthy Breakfast,Breakfast,Low,Yes
+
+Idli,Indian,Breakfast,Rice and Urad Dal,Soft,Low,150,5,Light Food,Breakfast,Low,Yes
+
+Paneer Butter Masala,Indian,Main Course,Paneer and Spices,Creamy Spicy,Medium,550,18,Protein Rich,Dinner,Medium,Yes
+
+Butter Chicken,Indian,Main Course,Chicken and Spices,Creamy,Medium,600,30,High Protein,Dinner,High,No
+
+Pizza,Italian,Fast Food,Cheese and Dough,Cheesy,Low,700,20,Quick Meal,Party,High,Yes
+
+Pasta,Italian,Main Course,Wheat and Sauce,Creamy,Low,500,12,Energy,Dinner,Medium,Yes
+
+Burger,American,Fast Food,Bread and Patty,Savory,Medium,600,25,Quick Meal,Lunch,Medium,No
+
+Sushi,Japanese,Main Course,Rice and Fish,Fresh,Low,350,22,Protein Rich,Lunch,High,No
+
+Ramen,Japanese,Soup,Noodles and Broth,Spicy,Medium,400,15,Warm Meal,Dinner,Medium,No
+
+Salad,Healthy,Healthy Food,Vegetables,Fresh,Low,150,5,Weight Management,Fitness Diet,Low,Yes
+
+Oatmeal,Healthy,Breakfast,Oats,Sweet,Low,200,8,High Fiber,Breakfast,Low,Yes
+
+Smoothie,Healthy,Beverage,Fruits,Fresh,Low,180,6,Nutrition,Fitness Diet,Medium,Yes
+
+Tacos,Mexican,Fast Food,Tortilla and Filling,Spicy,Medium,450,20,Energy,Lunch,Medium,No
+
+Fried Rice,Chinese,Main Course,Rice and Vegetables,Savory,Medium,500,10,Energy,Lunch,Low,Yes
+
+Chole Bhature,Indian,Main Course,Chickpeas and Bread,Spicy,High,650,18,Protein,Dinner,Medium,Yes
+
+Samosa,Indian,Snack,Potato and Flour,Spicy,Medium,300,5,Snack,Evening,Low,Yes
+
+Pani Puri,Indian,Snack,Flour and Spices,Spicy,Medium,200,3,Street Food,Evening,Low,Yes
+
+Grilled Chicken,Healthy,Main Course,Chicken,Savory,Low,350,35,High Protein,Fitness Diet,Medium,No

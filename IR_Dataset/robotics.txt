@@ -1,0 +1,7 @@
+Robotics is a branch of engineering and artificial intelligence that focuses on designing intelligent machines capable of performing tasks automatically.
+
+Robots use sensors, actuators and AI algorithms to interact with their environment.
+
+Robotics applications include industrial automation, healthcare robots, space exploration and autonomous systems.
+
+Artificial intelligence allows robots to make decisions and adapt to changing environments.

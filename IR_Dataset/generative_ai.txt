@@ -1,0 +1,7 @@
+Generative AI is a branch of artificial intelligence that can create new content such as text, images, audio and videos.
+
+Large Language Models are generative AI systems trained on massive amounts of text data.
+
+Examples of generative AI applications include chatbots, content generation, code generation and image creation.
+
+Generative AI uses deep learning architectures such as transformers.

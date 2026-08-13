@@ -1,0 +1,7 @@
+Computer Vision is a field of artificial intelligence that enables computers to interpret and understand visual information from images and videos.
+
+Computer vision techniques include image classification, object detection, image segmentation and facial recognition.
+
+Deep learning models such as CNNs are widely used in computer vision applications.
+
+Applications include medical imaging, autonomous driving, security systems and augmented reality.
